@@ -116,8 +116,12 @@ fun DetailViewerScreen(
     val snackbar = remember { SnackbarHostState() }
     val scope = rememberCoroutineScope()
     val context = LocalContext.current
-    BackHandler(enabled = showOcrText || showInfo) {
-        if (showInfo) showInfo = false else showOcrText = false
+    BackHandler {
+        when {
+            showInfo -> showInfo = false
+            showOcrText -> showOcrText = false
+            else -> onBack()
+        }
     }
 
     val date = remember(screenshot?.dateAdded) { screenshot?.dateAdded?.let { Date(it * 1000L) } }

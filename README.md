@@ -61,7 +61,7 @@ Instead of scrolling endlessly through your gallery, Sift helps you find the scr
 ## 📥 Installation
 
 1. Go to the [Releases](../../releases) section of this repository.
-2. When v2.0 is published, download `Sift-v2.0.apk` from the Releases section.
+2. Download `Sift-v2.0.1.apk` from the latest [GitHub Release](../../releases/latest).
 3. Open the downloaded APK on your Android device.
 4. Allow installation from this source if Android asks for permission.
 5. Complete the installation and launch **Sift**.
